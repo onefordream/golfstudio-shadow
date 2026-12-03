@@ -1,18 +1,10 @@
 {
-  "fetched_at": "2026-12-02 17:55 JST",
+  "fetched_at": "2026-12-03 19:50 JST",
   "menus": {
     "trial": {
       "label": "体験レッスン",
-      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2026/month:12/day:2/menu:3/hour:10/minute:0/staff:s1/shop:12299/shop_select:/online:1/target_page:selectdate",
+      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2026/month:12/day:3/menu:3/hour:10/minute:0/staff:s1/shop:12299/shop_select:/online:1/target_page:selectdate",
       "days": [
-        {
-          "date": "2026/12/02",
-          "weekday": "水",
-          "times": [
-            "18:00",
-            "19:00"
-          ]
-        },
         {
           "date": "2026/12/03",
           "weekday": "木",
@@ -23,9 +15,8 @@
           "date": "2026/12/04",
           "weekday": "金",
           "times": [
+            "11:00",
             "13:00",
-            "14:00",
-            "15:00",
             "16:00",
             "17:00",
             "18:00"
@@ -50,20 +41,21 @@
           "date": "2026/12/06",
           "weekday": "日",
           "times": [
-            "17:00",
             "18:00"
           ]
+        },
+        {
+          "date": "2026/12/07",
+          "weekday": "月",
+          "times": [],
+          "status": "店舗休日"
         },
         {
           "date": "2026/12/08",
           "weekday": "火",
           "times": [
-            "11:00",
             "12:00",
-            "13:00",
-            "14:00",
-            "15:00",
-            "16:00"
+            "15:00"
           ]
         },
         {
@@ -87,7 +79,6 @@
             "14:00",
             "15:00",
             "16:00",
-            "17:00",
             "20:00"
           ]
         },
@@ -127,9 +118,8 @@
         {
           "date": "2026/12/13",
           "weekday": "日",
-          "times": [
-            "13:00"
-          ]
+          "times": [],
+          "status": "スタッフ対応不可"
         },
         {
           "date": "2026/12/15",
@@ -203,6 +193,7 @@
             "12:00",
             "13:00",
             "14:00",
+            "16:00",
             "17:00",
             "18:00",
             "19:00"
@@ -213,6 +204,7 @@
           "weekday": "日",
           "times": [
             "12:00",
+            "13:00",
             "15:00",
             "16:00",
             "17:00",
@@ -336,6 +328,12 @@
           "weekday": "金",
           "times": [],
           "status": "店舗休日"
+        },
+        {
+          "date": "2027/01/02",
+          "weekday": "土",
+          "times": [],
+          "status": "店舗休日"
         }
       ],
       "booking": {
@@ -359,7 +357,7 @@
           ],
           [
             "target_page_reminder[day]",
-            "2"
+            "3"
           ],
           [
             "target_page_reminder[menu]",
@@ -471,7 +469,7 @@
           ],
           [
             "pageno_errcnt[1]",
-            "1"
+            "2"
           ],
           [
             "pageno",
@@ -498,16 +496,8 @@
     },
     "simulation": {
       "label": "シミュレーション打席",
-      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2026/month:12/day:2/menu:6/hour:10/minute:0/staff:s7/shop:12299/shop_select:/online:1/target_page:selectdate",
+      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2026/month:12/day:3/menu:6/hour:10/minute:0/staff:s7/shop:12299/shop_select:/online:1/target_page:selectdate",
       "days": [
-        {
-          "date": "2026/12/02",
-          "weekday": "水",
-          "times": [
-            "18:00",
-            "20:00"
-          ]
-        },
         {
           "date": "2026/12/03",
           "weekday": "木",
@@ -526,8 +516,7 @@
             "15:00",
             "16:00",
             "17:00",
-            "18:00",
-            "20:00"
+            "18:00"
           ]
         },
         {
@@ -560,6 +549,12 @@
             "18:00",
             "19:00"
           ]
+        },
+        {
+          "date": "2026/12/07",
+          "weekday": "月",
+          "times": [],
+          "status": "店舗休日"
         },
         {
           "date": "2026/12/08",
@@ -644,7 +639,6 @@
           "weekday": "日",
           "times": [
             "11:00",
-            "14:00",
             "15:00",
             "16:00"
           ]
@@ -867,6 +861,12 @@
           "weekday": "金",
           "times": [],
           "status": "店舗休日"
+        },
+        {
+          "date": "2027/01/02",
+          "weekday": "土",
+          "times": [],
+          "status": "店舗休日"
         }
       ],
       "booking": {
@@ -890,7 +890,7 @@
           ],
           [
             "target_page_reminder[day]",
-            "2"
+            "3"
           ],
           [
             "target_page_reminder[menu]",
@@ -1002,7 +1002,7 @@
           ],
           [
             "pageno_errcnt[1]",
-            "1"
+            "2"
           ],
           [
             "pageno",
@@ -1029,17 +1029,8 @@
     },
     "vip": {
       "label": "VIPルーム",
-      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2026/month:12/day:2/menu:7/hour:10/minute:0/staff:s8/shop:12299/shop_select:/online:1/target_page:selectdate",
+      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2026/month:12/day:3/menu:7/hour:10/minute:0/staff:s8/shop:12299/shop_select:/online:1/target_page:selectdate",
       "days": [
-        {
-          "date": "2026/12/02",
-          "weekday": "水",
-          "times": [
-            "18:00",
-            "19:00",
-            "20:00"
-          ]
-        },
         {
           "date": "2026/12/03",
           "weekday": "木",
@@ -1094,6 +1085,12 @@
             "18:00",
             "19:00"
           ]
+        },
+        {
+          "date": "2026/12/07",
+          "weekday": "月",
+          "times": [],
+          "status": "店舗休日"
         },
         {
           "date": "2026/12/08",
@@ -1303,8 +1300,6 @@
             "12:00",
             "13:00",
             "14:00",
-            "15:00",
-            "16:00",
             "17:00",
             "18:00",
             "19:00",
@@ -1395,6 +1390,12 @@
           "weekday": "金",
           "times": [],
           "status": "店舗休日"
+        },
+        {
+          "date": "2027/01/02",
+          "weekday": "土",
+          "times": [],
+          "status": "店舗休日"
         }
       ],
       "booking": {
@@ -1418,7 +1419,7 @@
           ],
           [
             "target_page_reminder[day]",
-            "2"
+            "3"
           ],
           [
             "target_page_reminder[menu]",
@@ -1530,7 +1531,7 @@
           ],
           [
             "pageno_errcnt[1]",
-            "1"
+            "2"
           ],
           [
             "pageno",
