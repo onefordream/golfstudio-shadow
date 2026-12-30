@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31 00:10 JST",
+  "fetched_at": "2026-12-31 06:17 JST",
   "menus": {
     "trial": {
       "label": "体験レッスン",
@@ -26,6 +26,12 @@
         {
           "date": "2027/01/03",
           "weekday": "日",
+          "times": [],
+          "status": "店舗休日"
+        },
+        {
+          "date": "2027/01/04",
+          "weekday": "月",
           "times": [],
           "status": "店舗休日"
         },
@@ -578,6 +584,12 @@
         {
           "date": "2027/01/03",
           "weekday": "日",
+          "times": [],
+          "status": "店舗休日"
+        },
+        {
+          "date": "2027/01/04",
+          "weekday": "月",
           "times": [],
           "status": "店舗休日"
         },
@@ -1146,6 +1158,12 @@
         {
           "date": "2027/01/03",
           "weekday": "日",
+          "times": [],
+          "status": "店舗休日"
+        },
+        {
+          "date": "2027/01/04",
+          "weekday": "月",
           "times": [],
           "status": "店舗休日"
         },
