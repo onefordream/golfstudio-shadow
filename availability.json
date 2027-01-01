@@ -1,16 +1,10 @@
 {
-  "fetched_at": "2027-01-01 19:33 JST",
+  "fetched_at": "2027-01-02 03:29 JST",
   "menus": {
     "trial": {
       "label": "体験レッスン",
-      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2027/month:1/day:1/menu:3/hour:10/minute:0/staff:s1/shop:12299/shop_select:/online:1/target_page:selectdate",
+      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2027/month:1/day:2/menu:3/hour:10/minute:0/staff:s1/shop:12299/shop_select:/online:1/target_page:selectdate",
       "days": [
-        {
-          "date": "2027/01/01",
-          "weekday": "金",
-          "times": [],
-          "status": "店舗休日"
-        },
         {
           "date": "2027/01/02",
           "weekday": "土",
@@ -419,7 +413,7 @@
           ],
           [
             "target_page_reminder[day]",
-            "1"
+            "2"
           ],
           [
             "target_page_reminder[menu]",
@@ -558,14 +552,8 @@
     },
     "simulation": {
       "label": "シミュレーション打席",
-      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2027/month:1/day:1/menu:6/hour:10/minute:0/staff:s7/shop:12299/shop_select:/online:1/target_page:selectdate",
+      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2027/month:1/day:2/menu:6/hour:10/minute:0/staff:s7/shop:12299/shop_select:/online:1/target_page:selectdate",
       "days": [
-        {
-          "date": "2027/01/01",
-          "weekday": "金",
-          "times": [],
-          "status": "店舗休日"
-        },
         {
           "date": "2027/01/02",
           "weekday": "土",
@@ -993,7 +981,7 @@
           ],
           [
             "target_page_reminder[day]",
-            "1"
+            "2"
           ],
           [
             "target_page_reminder[menu]",
@@ -1132,14 +1120,8 @@
     },
     "vip": {
       "label": "VIPルーム",
-      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2027/month:1/day:1/menu:7/hour:10/minute:0/staff:s8/shop:12299/shop_select:/online:1/target_page:selectdate",
+      "source_url": "https://golfstudio-shadow.jp/shop/myreserve/available/index/AD:/SI:/DM:/DI:/year:2027/month:1/day:2/menu:7/hour:10/minute:0/staff:s8/shop:12299/shop_select:/online:1/target_page:selectdate",
       "days": [
-        {
-          "date": "2027/01/01",
-          "weekday": "金",
-          "times": [],
-          "status": "店舗休日"
-        },
         {
           "date": "2027/01/02",
           "weekday": "土",
@@ -1567,7 +1549,7 @@
           ],
           [
             "target_page_reminder[day]",
-            "1"
+            "2"
           ],
           [
             "target_page_reminder[menu]",
